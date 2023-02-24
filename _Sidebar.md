@@ -1,1 +1,0 @@
-[test](https://github.com/killatomaito/hello-world/wiki/Test)
